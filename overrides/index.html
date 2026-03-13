@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="text-xl font-semibold mb-4">
+  {{ page.title }}
+</h1>
+
+<div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+
+{% for branch in page.meta.branches %}
+  {% include "components/card.html" %}
+{% endfor %}
+
+</div>
+
+{% endblock %}
