@@ -12,7 +12,7 @@
 
 ## Презентация
 
-<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTQ7TR6VjLc6qUT_FLM45NBC61LXRG9piXDBdVRzlgCymnUNmg9ccYJ9XVeXjJD4YjTrxkhPH_k2RD0/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="480" height="299" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe src="https://docs.google.com/presentation/d/1rnuriPkIxnEfxvI9uRGdecOYGBHHG0CJeLzQDyVPYfw/embed?start=false&loop=false&delayms=3000" frameborder="0" width="480" height="299" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 ## Материалы к уроку
 
